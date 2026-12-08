@@ -60,8 +60,6 @@
 </picture>
 </div>
 
-<a href="https://neramc.vercel.app"><img src="assets/portfolio-preview.png" width="100%" alt="웹 포트폴리오 neramc.vercel.app 첫 화면: 픽셀 글씨 NERAMC, 프로필 사진, 명령어를 입력할 수 있는 터미널"></a>
-
 <img src="assets/pipeline.svg" width="100%" alt="이 프로필과 사이트를 만드는 흐름. 그림: Python 스크립트(scripts/build_assets.py)가 SVG를 그려 README와 사이트에 씀. 웹 사이트: Remix 3 → Vite → Nitro → Vercel 배포. 기여 뱀: 매일 GitHub Actions가 애니메이션을 만들어 output 브랜치에 올림.">
 
 <div id="logs">
